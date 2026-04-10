@@ -1,0 +1,18 @@
+*.iml
+.gradle
+/local.properties
+/.idea
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# API Keys - NUNCA subir esto
+# (recuerda poner tu API key directamente en RetrofitClient.kt
+#  pero no la subas a GitHub en proyectos reales)
+
+# Project exclude paths
+/app/build/
+/app/build/intermediates/javac/debug/classes/
